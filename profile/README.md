@@ -1,4 +1,4 @@
-<img src="https://github.com/OneBook-ERP/.github/raw/main/profile/assets/hero.svg" alt="Onebook: every factory should run itself" width="100%">
+<img src="https://raw.githubusercontent.com/OneBook-ERP/%2Egithub/main/profile/assets/hero.svg" alt="Onebook: every factory should run itself" width="100%">
 
 <br>
 
@@ -25,7 +25,7 @@ Factory autonomy exists. A ₹1000 crore factory buys SCADA-ready machines and p
 
 Hardware companies stop at the machine. ERP companies start at the keyboard. We own the layer in between. That layer is Embedded ERP: the ERP gets its data from the machines themselves instead of from someone typing it in.
 
-<img src="https://github.com/OneBook-ERP/.github/raw/main/profile/assets/stack.svg" alt="Machines, broker, Onebook Box, the business" width="100%">
+<img src="https://raw.githubusercontent.com/OneBook-ERP/%2Egithub/main/profile/assets/stack.svg" alt="Machines, broker, Onebook Box, the business" width="100%">
 
 <br>
 
