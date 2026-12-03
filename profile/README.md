@@ -1,89 +1,96 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/OneBook-ERP/.github/main/profile/assets/banner.svg" alt="OneBook ERP: Embedded ERP, not another bookkeeping software" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/OneBook-ERP/.github/main/profile/assets/hero.svg" alt="Onebook: every factory should run itself" width="100%">
 
-<p align="center">
-  <b>Open source · Open IIoT · Open innovation</b><br>
-  A place for geeks, from Tamil Nadu, serving clients around the world.
-</p>
+<br>
 
-<p align="center">
-  <img alt="Built on Frappe" src="https://img.shields.io/badge/built%20on-Frappe-0089FF?style=for-the-badge">
-  <img alt="Open source" src="https://img.shields.io/badge/open-source-34d399?style=for-the-badge">
-  <img alt="Made in Tamil Nadu" src="https://img.shields.io/badge/made%20in-Tamil%20Nadu-f59e0b?style=for-the-badge">
-</p>
+**Embedded ERP.** Not another bookkeeping software.
 
----
+Only the largest factories have been able to afford autonomy. We build the machine layer, the AI and the ERP as one open stack, so every SME can run on it. From Tamil Nadu, for the world.
 
-## Who we are
+<br>
 
-Our clients don't want another book-keeping tool. They want an **embedded ERP**: software that sits inside the shop floor, the warehouse, the showroom and the lab, and runs the business from there.
+## `THE GAP`
 
-We are a Tamil Nadu team building **vertical, open-source ERP products** on Frappe and ERPNext, and shipping them to clients across the globe. We believe the best way to build trustworthy business software is in the open.
+Factory autonomy exists. A ₹1000 crore factory buys SCADA-ready machines and pays integrators to wire legacy systems to its ERP. Every other factory runs on registers, spreadsheets and guesswork about what happened on the floor yesterday.
 
-## How we work
-
-### 🎯 Zero-failure implementation
-
-Most ERP projects fail at go-live, not in the code. So we move the failure earlier, to where it is cheap.
-
-| Stage | What happens | Failure it removes |
+| | Enterprise route | **Onebook route** |
 |---|---|---|
-| **Mine** | We study how the business really runs before we configure anything | Building for the process on paper, not the real one |
-| **Fit** | Every step is mapped to Frappe standard first, custom code last | Needless customisation |
-| **Review** | Every change passes an AST-based code review gate | Bugs and unsafe patterns reaching a client site |
-| **Rehearse** | Migrations are dry-run on a clone of real data, with a rollback path | Surprises on go-live day |
-| **Launch** | The team goes live only once the rehearsal is clean | Launch-day firefighting |
+| **Machines** | Replace with SCADA-ready ones | **Keep every machine, any brand, any age** |
+| **Vendors** | Separate hardware, integration and ERP | **One company owns machine layer, AI and ERP** |
+| **Delivery** | Multi-year integration project | **One device on the floor, one subscription** |
+| **Data** | Sent to someone else's cloud | **Never leaves the factory** |
 
-The aim is simple: **no failed go-lives.** Anything that can break, we break first, on our side.
+<br>
 
-### ⛏️ Frappe-first process mining
+## `THE STACK`
 
-We start from the event trail the business already leaves behind: orders, stock moves, approvals, payments. Process mining shows where work actually flows, where it waits and where it loops. We then map that onto Frappe's native DocTypes and workflows, so clients get the standard platform instead of a one-off fork.
+Hardware companies stop at the machine. ERP companies start at the keyboard. We own the layer in between. That layer is Embedded ERP: the ERP gets its data from the machines themselves instead of from someone typing it in.
 
-### 🌳 AST-based code reviewers
+<img src="https://raw.githubusercontent.com/OneBook-ERP/.github/main/profile/assets/stack.svg" alt="Machines, broker, Onebook Box, the business" width="100%">
 
-Our reviewers read the syntax tree, not just the diff text. They check Frappe-specific rules: permission checks, unsafe SQL, hooks, and patches that can't be re-run safely. They run before a human opens the pull request, so human review time goes to design, not to catching typos.
+<br>
 
-### 🏭 Open IIoT
+## `TWO IDEAS`
 
-Machines, RFID, scales and sensors should talk to the ERP without a proprietary gateway in between. We build open connectors so shop-floor data lands directly in stock, production and quality records.
+### Linux for hardware
+One open layer that runs on any machine. Linux made hardware brands interchangeable. We do the same for the factory floor. A factory never has to replace a working machine to become intelligent. Machines, RFID, scales and sensors talk to the ERP through open connectors, with no proprietary gateway in between. **Open IIoT.**
 
-### 🧪 Open innovation
+### IDEO for ERPs
+Design the factory first, then the software. 100+ implementations, zero failures. We get there by moving failure to where it is cheap:
 
-We publish our vertical apps and share what we learn. Each industry we serve adds a reusable vertical for the next one.
+| Step | What we do | Failure it removes |
+|---|---|---|
+| `01 MINE` | **Frappe-first process mining.** We map how work really moves before configuring anything | Building for the process on paper |
+| `02 FIT` | Standard Frappe first, custom code last | Needless customisation |
+| `03 REVIEW` | **AST-based code reviewers** read the syntax tree and check permissions, unsafe SQL and patches that can't re-run, before a human opens the PR | Bugs reaching a client site |
+| `04 REHEARSE` | Dry-run migrations on a clone of real data, with a rollback path | Surprises on go-live day |
+| `05 LAUNCH` | Go live only when the rehearsal is clean | Launch-day firefighting |
 
-## What we build in the open
+<br>
 
-| Project | What it is |
+## `WHERE WE ARE`
+
+| | Status | |
+|---|---|---|
+| 🟢 **Broker** | `LIVE` | Running in a pilot factory on production machines |
+| 🔵 **Onebook Box** | `IN BUILD` | Machine layer, local AI and ERP on one device |
+| ⚪ **First Box deployments** | `NEXT` | Box goes onto factory floors alongside the broker |
+
+<br>
+
+## `BUILT IN THE OPEN`
+
+Open innovation: we publish our verticals and share what each industry teaches us.
+
+| Repository | What it is |
 |---|---|
-| [**campus**](https://github.com/OneBook-ERP/campus) | Higher-education layer on Frappe Education and ERPNext for Indian colleges |
-| [**ob_apparel**](https://github.com/OneBook-ERP/ob_apparel) | Yarn → fabric → garment manufacturing flow |
-| [**ob_jewellery**](https://github.com/OneBook-ERP/ob_jewellery) | Jewellery vertical |
-| [**ob-poultry**](https://github.com/OneBook-ERP/ob-poultry) | Poultry vertical |
-| [**onebook_fenestration**](https://github.com/OneBook-ERP/onebook_fenestration) | Windows and fenestration vertical |
-| [**onebook_school**](https://github.com/OneBook-ERP/onebook_school) | School management |
-| [**Auto-Ledger**](https://github.com/OneBook-ERP/Auto-Ledger) | The road to eliminating manual accounting assistance |
-| [**OneChat**](https://github.com/OneBook-ERP/OneChat) / [**yourwhatsapp**](https://github.com/OneBook-ERP/yourwhatsapp) | Chat and WhatsApp for ERPNext |
-| [**flowlane**](https://github.com/OneBook-ERP/flowlane) | Workflow tooling |
-| [**cad_quote**](https://github.com/OneBook-ERP/cad_quote) | Quotation from CAD |
-| [**ob_mobile_ui**](https://github.com/OneBook-ERP/ob_mobile_ui) | React Native mobile components |
+| [`campus`](https://github.com/OneBook-ERP/campus) | Higher-education layer on Frappe Education and ERPNext for Indian colleges |
+| [`ob_apparel`](https://github.com/OneBook-ERP/ob_apparel) | Yarn → fabric → garment manufacturing flow |
+| [`ob_jewellery`](https://github.com/OneBook-ERP/ob_jewellery) | Jewellery vertical |
+| [`ob-poultry`](https://github.com/OneBook-ERP/ob-poultry) | Poultry vertical |
+| [`onebook_fenestration`](https://github.com/OneBook-ERP/onebook_fenestration) | Windows and fenestration vertical |
+| [`onebook_school`](https://github.com/OneBook-ERP/onebook_school) | School management |
+| [`Auto-Ledger`](https://github.com/OneBook-ERP/Auto-Ledger) | The road to eliminating manual accounting assistance |
+| [`OneChat`](https://github.com/OneBook-ERP/OneChat) · [`yourwhatsapp`](https://github.com/OneBook-ERP/yourwhatsapp) | Chat and WhatsApp for ERPNext |
+| [`flowlane`](https://github.com/OneBook-ERP/flowlane) | Workflow tooling |
+| [`cad_quote`](https://github.com/OneBook-ERP/cad_quote) | Quotation from CAD |
+| [`ob_mobile_ui`](https://github.com/OneBook-ERP/ob_mobile_ui) | React Native mobile components |
 
-## Our promise
+<br>
 
-> **Committed to contribute. Co-created. Do crack. Be the change. Open to collaborate.**
+## `A PLACE FOR GEEKS`
+
+We are a Tamil Nadu team of vertical open-source builders, serving clients around the world who wanted an embedded ERP, not another bookkeeping tool.
+
+**Committed to contribute. Co-created. Do crack. Be the change. Open to collaborate.**
 
 - **Contribute** back to Frappe and ERPNext, not just consume them.
-- **Co-create** with clients and the community, not for them behind closed doors.
-- **Crack** the hard problems: the ones other vendors call "not possible in ERP".
-- **Be the change** that moves ERP from bookkeeping to running the business.
+- **Co-create** with clients and the community, not behind closed doors.
+- **Crack** the problems other vendors call "not possible in ERP".
+- **Be the change** that moves ERP from bookkeeping to running the factory.
 - **Collaborate** openly. Issues, pull requests and ideas are welcome.
 
-## Want to know more?
+<br>
 
-Building on Frappe, running a factory, or just a fellow geek? **Let's connect.**
+**Want to know more? Let's connect.** Open an issue or discussion in any public repo. Cheers.
 
-- 🌐 Open an issue or discussion in any public repo
-- 🤝 Pull requests are welcome
-
-Cheers! 🙌
+<sub>ONEBOOK · TAMIL NADU, INDIA · EMBEDDED ERP</sub>
